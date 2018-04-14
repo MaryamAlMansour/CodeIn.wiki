@@ -45,5 +45,19 @@ None
 Headers:
 Authorization JWT (token string)
 
+Create Portfolio - This is the REST API call to create a new portfolio.
+POST platform/portfolio_write/
+Body Parameters:
+user primary_key_of_user
+image image_file
+Headers:
+Authorization JWT (token string)
 
+Create Project - This is the REST API call to create new project.
+POST platform/project_write/
+Body Parameters:
+name name_of_project
+description description_of_project
+Headers:
+Authorization JWT (token string)
 
