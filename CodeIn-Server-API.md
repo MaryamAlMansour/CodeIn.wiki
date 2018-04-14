@@ -32,14 +32,14 @@ Headers:
 Authorization JWT (token string)
 
 List Project - This is the REST API call to list the user's projects.
-GET platforms/project/
+GET platform/project/
 Body Parameters:
 None
 Headers:
 Authorization JWT (token string)
 
 List Portfolio - This is the REST API call to list the user's portfolio.
-GET platforms/portfolio/
+GET platform/portfolio/
 Body Parameters:
 None
 Headers:
