@@ -61,3 +61,42 @@ description description_of_project
 Headers:
 Authorization JWT (token string)
 
+Delete Project - This is the REST API call to delete a project.
+GET platform/delete_poroject/(projectname)/
+Where projectname should be the name of a project in the database.
+Body Parameters:
+None
+Headers:
+Authorization JWT (token string)
+
+Delete Portfolio - This is the REST API call to delete a user's portfolio.
+GET platform/delete_portfolio/(username)/
+Where username should be the name of a user in the database.
+Body Parameters:
+None
+Headers:
+Authorization JWT (token string)
+
+Follow - This is the REST API call to follow a user.
+POST platform/followers/
+Body Parameters:
+user_from primary_key_of_user
+user_to primary_key_of_user
+Headers:
+Authorization JWT (token string)
+
+List Followers - This is the REST API call to list all followers.
+GET platform/followers/
+Body Parameters:
+None
+Headers:
+Authorization JWT (token string)
+
+Unfollow - This is the REST API call to unfollow a particular user.
+GET platform/unfollow/(pk_to)/(pk_from)
+Where pk_to is the user being followed, and pk_from is the user who is the follower.
+Body Parameters:
+None
+Headers:
+Authorization JWT (token string)
+
