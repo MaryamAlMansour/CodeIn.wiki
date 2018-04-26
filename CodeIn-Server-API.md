@@ -31,6 +31,13 @@ new_password2 new_password_value
 Headers:
 Authorization JWT (token string)
 
+List Users - This is the REST API call to list all users and their pks.
+GET server/users/
+Body Parameters:
+None
+Headers:
+Authorization JWT (token string)
+
 List Project - This is the REST API call to list the user's projects.
 GET platform/project/
 Body Parameters:
@@ -99,4 +106,14 @@ Body Parameters:
 None
 Headers:
 Authorization JWT (token string)
+
+Search Project - This is the REST API call to search for a project based on the project name.
+GET platform/project/get_search_project/?search_proj_name=(proj_name)
+Where proj_name is the name of a project.
+Body Parameters:
+None
+Headers:
+Authorization JWT (token string)
+
+
 
