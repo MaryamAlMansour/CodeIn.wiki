@@ -107,7 +107,7 @@ None
 Headers:
 Authorization JWT (token string)
 
-Search Project - This is the REST API call to search for a project based on the project name.
+Search Project By Name - This is the REST API call to search for a project based on the project name.
 GET platform/project/get_search_project/?search_proj_name=(proj_name)
 Where proj_name is the name of a project.
 Body Parameters:
@@ -115,5 +115,10 @@ None
 Headers:
 Authorization JWT (token string)
 
-
-
+Search Project By User - This is the REST API call to search for a project based on the user.
+GET platform/project/get_search_project/?search_user_projs=(user_pk)
+Where user_pk is a user's primary key in the database.
+Body Parameters:
+None
+Headers:
+Authorization JWT (token string)
