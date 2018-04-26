@@ -38,6 +38,22 @@ None
 Headers:
 Authorization JWT (token string)
 
+Search User By Name - This is the REST API call to search for a user based on their user name.
+GET server/get_search_user/?search_user_name=(username)
+Where username is the name of a user in the database.
+Body Parameters:
+None
+Headers:
+Authorization JWT (token string)
+
+Search User By Email - This is the REST API call to search for a user based on their email.
+GET server/get_search_user/?search_email=(user_email)
+Where user_email is the email of a user in the database.
+Body Parameters:
+None
+Headers:
+Authorization JWT (token string)
+
 List Project - This is the REST API call to list the user's projects.
 GET platform/project/
 Body Parameters:
